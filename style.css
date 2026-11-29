@@ -2,18 +2,18 @@
 *{
     box-sizing: border-box;
     font-family: "Inter", sans-serif;
-    line-height: ;
 }
 body{
     margin: 0;
 }
-header{
+header:not(.hero-container){
     height: 72px;
-    width: 1040px;
+    max-width: 1090px;
     display: flex;
     justify-content: space-between;
     margin: 0 auto;
     padding: 0 25px;
+    border-bottom: 1px solid #1a1a1a;
 }
 h1{
     color: #1a1a1a;
@@ -34,32 +34,42 @@ nav ul li{
    padding-left: 2rem;
    
 }
-.nav-links a{
+.nav-link a{
    color: #1a1a1a;
-   font-size: 1.2rem;
-   font-weight: lighter;
+   font-size: 1rem;
+   font-weight: 400;
 }
 main{
     height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 section:first-child{
-    width: 1265;
-    height: 520px;
+    box-sizing: content-box;
+    height: auto;
+    padding: 80px 0;
 }
 .hero-container{
-    width: 1040px;
-    height: 32.5rem;
-    margin: auto;
-    padding: 0 25px;
+    width: 100%;
+    max-width: 1104px;
+    height: 361px;
+    margin: 0 auto;
+    padding: 0 32px;
     display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 64px;
 }
 .hero-container h2{
     font-size: 3rem;
     color: #1a1a1a;
-    letter-spacing: 3px;
 }
 .hero-container h3{
     font-size: 1.5rem;
     display: inline-block;
     margin: 0;
+}
+
+img{
+    height: 360px;
+    width: 360px;
 }
