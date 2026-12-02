@@ -4,6 +4,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 /* Root */
@@ -75,7 +76,7 @@ main {
     flex-direction: column;
 }
 
-section:first-child {
+#hero-section {
     height: auto;
     padding: 8rem 0;
 }
@@ -158,22 +159,47 @@ section:first-child {
 }
 
 /* About */
-.about-container {
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2.4rem;
+}
+#about, #skills {
+    padding: 8rem 0;
+    background-color: #f4f4f4;
+}
+
+.about-container, .skills-container {
     margin: 0 auto;
     width: 100%;
     max-width: 110.4rem;
     padding: 0 3.2rem;
 }
 
-#about {
-    padding: 8rem 0;
-    background-color: #f4f4f4;
+h2.title {
+    margin-top: 0;
+    line-height: 1.2;
+}
+
+p.text{
+    color: #52525b;
+}
+
+.first-para{
+    line-height: 1.95rem;
+    font-size: 1.3rem;
+    margin-bottom: 0.2rem;
+    letter-spacing: 0.08em;
+}
+
+.sec-para{
+    line-height: 2.4rem;
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
 }
 
 .about-grid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 2.4rem;
 }
 
 .cards {
@@ -184,20 +210,24 @@ section:first-child {
     text-align: left;
 }
 
-.about-container > p:first-child {
-    line-height: 1.95rem;
-    font-size: 1.3rem;
-    margin-bottom: 0.8rem;
-}
-
-.about-container h2 {
-    margin-top: 0;
+.cards h3{
+    color: #1a1a1a;
     margin-bottom: 1.2rem;
-    line-height: 1.2;
+    font-size: 2.0rem;
 }
 
-.about-container > p:last-of-type {
-    line-height: 2.4rem;
-    font-size: 1.6rem;
-    margin-bottom: 0.2rem;
+.cards p{
+    line-height: 2.5rem;
+    font-size: 1.5rem;
+    color: #3f3f46;
+}
+
+#skills{
+    background-color: inherit;
+}
+
+.icon-container{
+    height: 0.4rem;
+    width: 0.4rem;
+
 }
