@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=code,css,javascript,pull_request" />
 </head>
 <body>
     <header>
@@ -68,14 +69,35 @@
                 <p class="text first-para">SKILLS</p>
                 <h2 class="title">Skills</h2>
                 <p class="text sec-para">[One line about the tools you use and are still learning.]</p>
-                <div class="grid skills-grid-container">
-                    <div class="cards">
-                        <div class="icon-container"></div>
+                <div class="grid" id="skills-grid">
+                    <div class="cards skills-cards">
+                        <div class="icon"><i class="material-symbols-outlined">code</i></div>
+                        <span>HTML</span>
+                        <p>Page structure</p>
                     </div>
-                    <div class="cards">
-
+                    <div class="cards skills-cards">
+                       <div class="icon"><i class="material-symbols-outlined">css</i></div>
+                        <span>CSS</span>
+                        <p>Styling and layout</p>
                     </div>
-                    <div class="cards"></div>
+                    <div class="cards skills-cards">
+                        <span class="material-symbols-outlined">
+                        javascript
+                        </span>
+                        <span>JavaScript</span>
+                        <p>Interactivity</p>
+                    </div>
+                    <div class="cards skills-cards">
+                       <div class="icon"><i class="material-symbols-outlined">code</i></div>
+                        <span>React</span>
+                        <p>Component</p>
+                    </div>
+                    <div class="cards skills-cards">
+                        <div class="icon"><span class="material-symbols-outlined">
+pull_request
+</span></div>
+                        <span>Git & GitHub</span>
+                        <p>Version control</p>
                 </div>
             </div>
         </section>

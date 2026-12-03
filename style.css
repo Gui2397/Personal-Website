@@ -17,6 +17,13 @@ body {
     font-size: 1.6rem;
 }
 
+.header-inner, .hero-container, .about-container, .skills-container{
+    width: 100%;
+    max-width: 104.0rem;
+    margin: 0 auto;
+    box-sizing: content-box;
+    padding: 0 3.2rem;
+}
 /* Header */
 header {
     width: 100%;
@@ -25,15 +32,15 @@ header {
 
 .header-inner {
     height: 7.2rem;
-    max-width: 109rem;
     display: flex;
     justify-content: space-between;
-    margin: 0 auto;
     padding: 0 2.5rem;
+    align-items: center;
 }
 
 h1 {
     color: #1a1a1a;
+    
 }
 
 h2 {
@@ -47,7 +54,6 @@ nav {
 
 nav ul {
     display: flex;
-    align-items: center;
     margin: 0;
     padding: 0;
     height: 100%;
@@ -83,11 +89,7 @@ main {
 
 /* Hero */
 .hero-container {
-    width: 100%;
-    max-width: 110.4rem;
     height: 36.1rem;
-    margin: 0 auto;
-    padding: 0 3.2rem;
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     gap: 6.4rem;
@@ -169,13 +171,6 @@ main {
     background-color: #f4f4f4;
 }
 
-.about-container, .skills-container {
-    margin: 0 auto;
-    width: 100%;
-    max-width: 110.4rem;
-    padding: 0 3.2rem;
-}
-
 h2.title {
     margin-top: 0;
     line-height: 1.2;
@@ -226,8 +221,12 @@ p.text{
     background-color: inherit;
 }
 
-.icon-container{
-    height: 0.4rem;
-    width: 0.4rem;
-
+#skills-grid{
+    grid-template-columns: repeat(5, 182px);
+}
+.skills-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    border: 1px solid #d4d4d8;
 }
