@@ -17,7 +17,7 @@ body {
     font-size: 1.6rem;
 }
 
-.header-inner, .hero-container, .about-container, .skills-container{
+.header-inner, .hero-container, .about-container, .skills-container, .projects-container{
     width: 100%;
     max-width: 104.0rem;
     margin: 0 auto;
@@ -173,7 +173,8 @@ main {
 
 h2.title {
     margin-top: 0;
-    line-height: 1.2;
+    line-height: 1.3;
+    letter-spacing: 0.08rem;
 }
 
 p.text{
@@ -229,4 +230,24 @@ p.text{
     flex-direction: column;
     gap: 0.8rem;
     border: 1px solid #d4d4d8;
+}
+.skills-container .cards i{
+    font-size: 3.2rem;
+    color: #1a1a1a;
+    width: 4rem;
+    height: 4rem;
+    border: 1px dashed #8a8a92;
+    border-radius: .6rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.skills-container .cards i:last-child{
+    font-size: 2.4rem;
+}
+.cards span{
+    font-size: 2rem;
+    color: #1a1a1a;
+    line-height: 26px;
 }
