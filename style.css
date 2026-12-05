@@ -166,7 +166,7 @@ main {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 2.4rem;
 }
-#about, #skills {
+#about, #skills, #projects {
     padding: 8rem 0;
     background-color: #f4f4f4;
 }
@@ -216,6 +216,7 @@ p.text{
     line-height: 2.5rem;
     font-size: 1.5rem;
     color: #3f3f46;
+    text-align: left;
 }
 
 #skills{
@@ -250,4 +251,44 @@ p.text{
     font-size: 2rem;
     color: #1a1a1a;
     line-height: 26px;
+}
+.project-image{
+    background: url('./mosaic.jpg');
+    height: 160px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 0.8rem;
+    border-top-right-radius: 0.8rem;
+    border-bottom: 1px dashed #1a1a1a;
+}
+.project-info{
+    height: 20rem;
+    background-color: #FFF;
+    padding: 2.4rem;
+    border-bottom-left-radius: 0.8rem;
+    border-bottom-right-radius: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.project-info h3{
+    line-height: 2.6rem;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1a1a1a;
+}
+.project-info p{
+    line-height: 2.3rem;
+    font-size: 1.5rem;
+    color: #3f3f46;
+    margin-bottom: .5rem;
+}
+.project-info .tech-stack span{
+    font-size: 1.3rem;
+    line-height: 1.95rem;
+    color: #3f3f46;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #a1a1aa;
+    border-radius: 0.8rem;
 }
