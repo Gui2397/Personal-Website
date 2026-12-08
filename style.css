@@ -54,17 +54,18 @@ nav {
 
 nav ul {
     display: flex;
-    margin: 0;
-    padding: 0;
-    height: 100%;
+    align-items: center;
+    gap: 0.8rem;              /* space between pills */
     list-style-type: none;
 }
 
 nav ul li {
-    padding-left: 2rem;
+    padding-left: 0;          /* remove the old 5rem, gap handles spacing now */
 }
 
 .nav-link a {
+    padding: 0.8rem 1.4rem;   /* this creates the pill size around any word */
+    border-radius: 0.8rem;
     color: #1a1a1a;
     font-size: 1.4rem;
     font-weight: 400;
@@ -72,7 +73,12 @@ nav ul li {
 }
 
 .nav-link a:hover {
-    text-decoration: underline;
+    background-color: #1a1a1a1f;   /* ~12% dark, same idea as your #1a1a1a3b */
+}
+
+.nav-link a:focus-visible {
+    outline: 3px solid #1a1a1a;
+    outline-offset: 2px;
 }
 
 /* Main */
@@ -187,7 +193,7 @@ main {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 2.4rem;
 }
-#about, #skills, #projects, #contact {
+#about, #skills, #projects{
     padding: 8rem 0;
     background-color: #f4f4f4;
 }
@@ -227,7 +233,6 @@ p.sec-para{
     border-radius: 0.8rem;
     padding: 2.4rem;
     text-align: left;
-    
 }
 
 .cards h3{
@@ -333,7 +338,12 @@ p.sec-para{
     font-size: 1.4rem;
     text-decoration: none;
 }
+/* Contact */
 
+ #contact {
+    padding: 8rem 0;
+    background-color: inherit;
+ }
 .contact-container .title, .contact-container .text{
     text-align: center;
 }
@@ -349,7 +359,20 @@ p.sec-para{
 }
 .contact-cards p {
     font-size: 1.6rem;
+    color: #1a1a1a;
 }
-.contact-cards .first-para {
-    font-size: 1.3rem;
+/* Footer */
+#footer{
+   width: 100%;
+   background-color: #f4f4f4;
+}
+.inner-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #1a1a1a;
+    max-width: 104.0rem;
+    margin: 0 auto;
+    box-sizing: content-box;
+    padding: 3.2rem;
 }
