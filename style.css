@@ -182,9 +182,7 @@ main {
     outline-offset: 2px;
 }
 
-.cards{
-    border: 1px solid #d4d4d8;
-}
+
 /* About */
 .grid{
     display: grid;
@@ -218,7 +216,7 @@ p.first-para{
 p.sec-para{
     line-height: 2.4rem;
     font-size: 1.6rem;
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
 }
 
 .about-grid-container {
@@ -231,6 +229,21 @@ p.sec-para{
     border-radius: 0.8rem;
     padding: 2.4rem;
     text-align: left;
+    border: 1px solid #d4d4d8;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transform: translateY(0px);
+    transition: all 0.3s ease;
+}
+
+/* Para lang sa mga card na aangat */
+.card-hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
 }
 
 .cards h3{
@@ -283,18 +296,7 @@ p.sec-para{
 }
 /*Pc is stand for Project Card*/
 
-
-.project-cards .pc1{
-    background: url('./mosaic.jpg');
-}
-.project-cards .pc2{
-    background: url("./projectportfolio.jpg");
-}
-.project-cards .pc3{
-    background: url('./psuPortal.jpg');
-    background-position-y: top;
-}
-.project-cards .project-image{
+.project-image{
     height: 16.0rem;
     width: 100%;
     background-size: cover;
@@ -303,12 +305,24 @@ p.sec-para{
     border-top-right-radius: 0.8rem;
     border-bottom: 1px dashed #1a1a1a;
 }
+.pc1{
+    background-image: url('./mosaic.jpg');
+}
+.pc2{
+    background-image: url("./projectportfolio.jpg");
+}
+.pc3{
+    background-image: url('./psuPortal.jpg');
+    background-position: center top;
+}
+
 .project-info{
     height: auto;
     background-color: #FFF;
     padding: 2.4rem;
     border-bottom-left-radius: 0.8rem;
     border-bottom-right-radius: 0.8rem;
+    border-bottom: 1px dashed #1a1a1a;
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
