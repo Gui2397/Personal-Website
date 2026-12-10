@@ -52,19 +52,16 @@ nav {
     padding: 1rem 0;
 }
 
-nav ul {
+
+nav ul{
     display: flex;
     align-items: center;
-    gap: 0.8rem;              /* space between pills */
+    gap: 0.8rem; /* space between pills */
     list-style-type: none;
 }
 
-nav ul li {
-    padding-left: 0;          /* remove the old 5rem, gap handles spacing now */
-}
-
-.nav-link a {
-    padding: 0.8rem 1.4rem;   /* this creates the pill size around any word */
+.nav-link a{
+    padding: 0.8rem 1.4rem;  /* this creates the pill size around any word */
     border-radius: 0.8rem;
     color: #1a1a1a;
     font-size: 1.4rem;
@@ -72,10 +69,9 @@ nav ul li {
     text-decoration: none;
 }
 
-.nav-link a:hover {
-    background-color: #1a1a1a1f;   /* ~12% dark, same idea as your #1a1a1a3b */
+.nav-link a:hover{
+    background-color: #1a1a1a1f;
 }
-
 .nav-link a:focus-visible {
     outline: 3px solid #1a1a1a;
     outline-offset: 2px;
@@ -128,9 +124,7 @@ main {
 }
 
 .image-container {
-    background-color: #e4e4e7;
     display: flex;
-    color: #8a8a92;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -141,7 +135,11 @@ main {
     min-height: 36rem;
     max-width: 36rem;
 }
-
+.image-container img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
 /* Buttons */
 .btn-container {
     display: flex;
@@ -283,10 +281,21 @@ p.sec-para{
     line-height: 26px;
     font-weight: bold;
 }
+/*Pc is stand for Project Card*/
 
-.project-image{
+
+.project-cards .pc1{
     background: url('./mosaic.jpg');
-    height: 160px;
+}
+.project-cards .pc2{
+    background: url("./projectportfolio.jpg");
+}
+.project-cards .pc3{
+    background: url('./psuPortal.jpg');
+    background-position-y: top;
+}
+.project-cards .project-image{
+    height: 16.0rem;
     width: 100%;
     background-size: cover;
     background-position: center;
@@ -294,7 +303,6 @@ p.sec-para{
     border-top-right-radius: 0.8rem;
     border-bottom: 1px dashed #1a1a1a;
 }
-
 .project-info{
     height: auto;
     background-color: #FFF;
@@ -376,3 +384,4 @@ p.sec-para{
     box-sizing: content-box;
     padding: 3.2rem;
 }
+
