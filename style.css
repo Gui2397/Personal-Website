@@ -188,6 +188,7 @@ main {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 2.4rem;
+    margin-top: 2rem;
 }
 #about, #skills, #projects{
     padding: 8rem 0;
@@ -216,7 +217,6 @@ p.first-para{
 p.sec-para{
     line-height: 2.4rem;
     font-size: 1.6rem;
-    margin-bottom: 2rem;
 }
 
 .about-grid-container {
@@ -233,6 +233,7 @@ p.sec-para{
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
     transform: translateY(0px);
     transition: all 0.3s ease;
+    
 }
 
 /* Para lang sa mga card na aangat */
@@ -411,3 +412,16 @@ p.sec-para{
     padding: 3.2rem;
 }
 
+
+@media(max-width: 768px){
+    
+    .header-inner{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        max-width: 100%;
+        width: auto;
+        padding: 2rem;
+
+    }
+}
