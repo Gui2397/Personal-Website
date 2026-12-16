@@ -412,7 +412,7 @@ p.sec-para{
 }
 
 
-@media(max-width: 768px){
+@media(max-width: 390px){
      
     .header-inner,
     .hero-container,
@@ -423,24 +423,28 @@ p.sec-para{
         padding: 0 2rem;        /* ito lang ang mahalagang linya rito */
     }
 
+    /*Header Section*/
 
     .header-inner{
-        flex-direction: column;
-        justify-content: center;
         align-items: center;
         max-width: 100%;
         width: auto;
-        padding: 1rem;
+        padding: 1rem 2rem;
 
     }
-    #hero-section{
+    h1{
+        line-height: 20px;
+    }
+    #about, #skills, #projects,#hero-section, #contact{
         padding: 4.8rem 0;
     }
+    /*Hero Section*/
 
     .hero-container{
         min-height: 0;
         grid-template-columns: 1fr;
         padding: 0 2rem;
+        gap: 2.4rem;
     }
 
     .image-container{
@@ -451,6 +455,11 @@ p.sec-para{
     .hero-intro-container{
         line-height: 1.5;
     }
+    .hero-container p{
+        font-size: 1.6rem;
+        line-height: 2.4rem;
+        margin-bottom: 3.2rem;
+    }
     .hero-container h2{
         font-size: 3.2rem;
         margin: 0;
@@ -460,6 +469,20 @@ p.sec-para{
      }
      .btn-container{
         flex-direction: column;
+        gap: 1.6rem;
      }
      
+     /* About Section */
+     h2.title{
+        font-size: 2.6rem;
+     }
+     .about-container .grid, #project-grid, .grid {
+        grid-template-columns: 1fr;
+        gap: 1.6rem;
+     }
+     /*Sklls Section*/
+
+     #skills-grid{
+        grid-template-columns: repeat(2, 1fr);
+     }
 }
