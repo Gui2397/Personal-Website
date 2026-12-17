@@ -264,7 +264,7 @@ p.sec-para{
 }
 
 #skills-grid{
-    grid-template-columns: repeat(5, 182px);
+    grid-template-columns: repeat(5, 1fr);
 }
 .skills-cards{
     display: flex;
@@ -411,8 +411,12 @@ p.sec-para{
     padding: 3.2rem;
 }
 
+/* Hidden on desktop */
+.menu-toggle {
+    display: none;
+}
 
-@media(max-width: 390px){
+@media(max-width: 768px){
      
     .header-inner,
     .hero-container,
@@ -471,6 +475,9 @@ p.sec-para{
         flex-direction: column;
         gap: 1.6rem;
      }
+     .btn{
+        font-size: 1.4rem       ;
+     }
      
      /* About Section */
      h2.title{
@@ -485,4 +492,63 @@ p.sec-para{
      #skills-grid{
         grid-template-columns: repeat(2, 1fr);
      }
+     /*Footer Section*/
+     .inner-footer{
+        flex-direction: column;
+        gap: 1.6rem;
+     }
+
+     /*for hamburger menu*/
+     .header-inner{
+        height: auto;
+        min-height: 7.2rem; /* Adjust the height to accommodate the menu when open */
+        flex-wrap: wrap;
+        padding: 1rem 2rem;
+    }
+
+    .menu-toggle{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 4.4rem;
+        height: 4.4rem;
+        background-color: #fff;
+        border: 2px solid #1a1a1a;
+        border-radius: 0.6rem;
+        cursor: pointer;
+    }
+    
+    .menu-toggle:focus-visible {
+        outline: 3px solid #1a1a1a;
+        outline-offset: 2px;
+    }
+
+    /*Menu is closed by default, full  below the logo and button*/
+
+    #main-nav{
+        display: none;
+        width: 100%;
+        padding: 0;
+    }
+    #main-nav.open{
+        display: block;
+    }
+
+    #main-nav ul{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.4rem;
+        padding: 1rem 0;
+
+    }
+    #main-nav a{
+        display: block; /* the whole row is tappable */
+        padding: 1.2rem 1.4rem;
+    }
+}
+
+
+
+@media(max-width: 768px){
+    
 }
