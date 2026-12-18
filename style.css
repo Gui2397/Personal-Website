@@ -311,22 +311,13 @@ p.sec-para{
     height: 16rem;
     width: 100%;
     flex-shrink: 0;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    object-fit: cover;
+    object-position: center;
+    display: block;
     border-bottom: 1px dashed #1a1a1a;
 }
 
-.pc1 {
-    background-image: url('./image.png');
-}
-
-.pc2 {
-    background-image: url('./projectportfolio.jpg');
-}
-
 .pc3 {
-    background-image: url('./psuPortal.jpg');
     background-position: center top;
     filter: contrast(1.15) brightness(0.95) saturate(1.1);
 }
@@ -405,9 +396,9 @@ p.sec-para{
     justify-content: space-between;
     align-items: center;
     color: #1a1a1a;
-    max-width: 104.0rem;
+    width: 100%;
+    max-width: 110.4rem;
     margin: 0 auto;
-    box-sizing: content-box;
     padding: 3.2rem;
 }
 
