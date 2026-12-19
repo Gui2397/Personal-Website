@@ -1,3 +1,34 @@
+:root {
+    /* Text */
+    --text-primary: #1a1a1a;
+    --text-secondary: #52525b;
+    --text-body: #3f3f46;
+    --text-on-dark: #fff;
+
+    /* Backgrounds */
+    --bg-page: #fff;
+    --bg-section: #f4f4f4;
+    --bg-dark: #1a1a1a;
+    --bg-dark-hover: #3f3f46;
+    --bg-light-hover: #e4e4e7;
+    --bg-nav-hover: #1a1a1a1f;
+
+    /* Borders */
+    --border-strong: #1a1a1a;
+    --border-color: #d4d4d8;
+    --border-muted: #a1a1aa;
+    --border-dashed: #8a8a92;
+
+    /* Shape and effects */
+    --radius-sm: 0.6rem;
+    --radius-md: 0.8rem;
+    --shadow-card: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-card-hover: 0 6px 8px rgba(0, 0, 0, 0.15);
+    --transition: 0.3s ease;
+
+    /* Layout */
+    --container-width: 110.4rem;
+}
 
 /* CSS Reset */
 *, *::before, *::after {
@@ -26,7 +57,7 @@ body {
 /* Header */
 header {
     width: 100%;
-    border-bottom: 1px solid #1a1a1a;
+    border-bottom: 1px solid var(--border-strong);
 }
 
 .header-inner {
@@ -38,7 +69,7 @@ header {
 }
 
 h1 {
-    color: #1a1a1a;
+    color: var(--text-primary);
     font-size: 2rem;
 }
 
@@ -62,7 +93,7 @@ nav ul{
 .nav-link a{
     padding: 0.8rem 1.4rem;  /* this creates the pill size around any word */
     border-radius: 0.8rem;
-    color: #1a1a1a;
+    color: var(--text-primary);
     font-size: 1.4rem;
     font-weight: 400;
     text-decoration: none;
@@ -72,7 +103,7 @@ nav ul{
     background-color: #1a1a1a1f;
 }
 .nav-link a:focus-visible {
-    outline: 3px solid #1a1a1a;
+    outline: 3px solid var(--border-strong);
     outline-offset: 2px;
 }
 
@@ -103,13 +134,13 @@ main {
 .hero-container h2 {
     font-size: 4.8rem;
     margin-bottom: 1rem;
-    color: #1a1a1a;
+    color: var(--text-primary);
 }
 
 .hero-container h3 {
     font-size: 2.4rem;
     font-weight: normal;
-    color: #52525b;
+    color: var(--text-secondary);
     display: inline-block;
     margin: 0;
 }
@@ -118,7 +149,7 @@ main {
     margin: 1.875rem 0;
     font-size: 1.6rem;
     font-weight: 400;
-    color: #3f3f46;
+    color: var(--text-body);
     line-height: 2.4rem;
 }
 
@@ -147,7 +178,7 @@ main {
 
 .btn {
     padding: 0 2.4rem;
-    border: 2px solid #1a1a1a;
+    border: 2px solid var(--border-strong);
     font-size: 1.6rem;
     font-weight: bold;
     border-radius: 0.6rem;
@@ -161,16 +192,16 @@ main {
 }
 
 .btn-primary {
-    background-color: #1a1a1a;
-    color: #FFF;
+    background-color: var(--bg-dark);
+    color: var(--text-on-dark);
 }
 .btn-primary:hover {
-    background-color: #3f3f46;
-    border-color: #3f3f46;
+    background-color: var(--bg-dark-hover);
+    border-color: var(--bg-dark-hover);
 }
 .btn-secondary {
-    background-color: #FFF;
-    color: #1a1a1a;
+    background-color:var(--bg-page);
+    color: var(--text-primary);
 }
 .btn-secondary:hover{
     background-color: #e4e4e7;
