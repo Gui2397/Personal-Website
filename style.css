@@ -50,7 +50,7 @@ body {
 
 .header-inner, .hero-container, .about-container, .skills-container, .projects-container, .contact-container{
     width: 100%;
-    max-width: 110.4rem;
+    max-width: var(--container-width);
     margin: 0 auto;
     padding: 0 3.2rem;
 }
@@ -92,7 +92,7 @@ nav ul{
 
 .nav-link a{
     padding: 0.8rem 1.4rem;  /* this creates the pill size around any word */
-    border-radius: 0.8rem;
+    border-radius: var(--radius-md);
     color: var(--text-primary);
     font-size: 1.4rem;
     font-weight: 400;
@@ -160,7 +160,7 @@ main {
     align-items: center;
     justify-self: end;
     font-size: 1.4rem;
-    border-radius: 0.8rem;
+    border-radius: var(--radius-md);
     width: 100%;
     min-height: 36rem;
     max-width: 36rem;
@@ -181,7 +181,7 @@ main {
     border: 2px solid var(--border-strong);
     font-size: 1.6rem;
     font-weight: bold;
-    border-radius: 0.6rem;
+    border-radius: var(--radius-sm);
     min-height: 4.4rem;
     display: inline-flex;
     align-items: center;
@@ -204,11 +204,11 @@ main {
     color: var(--text-primary);
 }
 .btn-secondary:hover{
-    background-color: #e4e4e7;
+    background-color: var(--bg-light-hover);
 }
 
 .btn:focus-visible {
-    outline: 3px solid #1a1a1a;
+    outline: 3px solid var(--border-strong);
     outline-offset: 2px;
 }
 
@@ -222,7 +222,7 @@ main {
 }
 #about, #skills, #projects{
     padding: 8rem 0;
-    background-color: #f4f4f4;
+    background-color: var(--bg-section,#e4e4e7);
 }
 
 h2.title {
@@ -233,7 +233,7 @@ h2.title {
 }
 
 p.text{
-    color: #52525b;
+    color: var(--text-secondary);
 }
 
 p.first-para{
@@ -255,30 +255,29 @@ p.sec-para{
 
 .cards {
     height: auto;
-    background-color: #FFF;
-    border-radius: 0.8rem;
+    background-color: var(--bg-page);
+    border-radius: var(--radius-md);
     padding: 2.4rem;
     text-align: left;
-    border: 1px solid #d4d4d8;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border-color);
     transform: translateY(0px);
-    transition: all 0.3s ease;
+    transition: all var(--transition);
     
 }
 
 /* Para lang sa mga card na aangat */
 .card-hover {
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition), box-shadow var(--transition);
 }
 
 .card-hover:hover {
     transform: translateY(-4px);
-    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+    box-shadow: var(--shadow-card-hover);
 }
 
 .cards h3{
-    color: #1a1a1a;
+    color: var(--text-primary);
     margin-bottom: 1.2rem;
     font-size: 2.0rem;
 }
@@ -286,7 +285,7 @@ p.sec-para{
 .cards p{
     line-height: 2.5rem;
     font-size: 1.5rem;
-    color: #3f3f46;
+    color: var(--text-body);
     text-align: left;
 }
 
@@ -305,11 +304,11 @@ p.sec-para{
 
 .skills-container .cards i{
     font-size: 3.2rem;
-    color: #1a1a1a;
+    color: var(--text-primary);
     width: 4rem;
     min-height: 4rem;
-    border: 1px dashed #8a8a92;
-    border-radius: .6rem;
+    border: 1px dashed var(--border-dashed);
+    border-radius: var(--radius-sm);
     text-align: center;
     display: flex;
     justify-content: center;
@@ -321,7 +320,7 @@ p.sec-para{
 
 .cards span{
     font-size: 2rem;
-    color: #1a1a1a;
+    color: var(--text-primary);
     line-height: 26px;
     font-weight: bold;
 }
@@ -332,9 +331,9 @@ p.sec-para{
 .project-cards {
     display: flex;
     flex-direction: column;
-    background-color: #fff;
-    border: 1px solid #d4d4d8;
-    border-radius: 0.8rem;
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     overflow: hidden;
 }
 
@@ -345,7 +344,7 @@ p.sec-para{
     object-fit: cover;
     object-position: center;
     display: block;
-    border-bottom: 1px dashed #1a1a1a;
+    border-bottom: 1px dashed var(--border-strong);
 }
 
 .pc3 {
@@ -364,13 +363,13 @@ p.sec-para{
 .project-info h3 {
     font-size: 2rem;
     line-height: 2.6rem;
-    color: #1a1a1a;
+    color: var(--text-primary);
 }
 
 .project-info p {
     font-size: 1.5rem;
     line-height: 2.3rem;
-    color: #3f3f46;
+    color: var(--text-body);
     margin-bottom: 0.5rem;
 }
 
@@ -383,10 +382,10 @@ p.sec-para{
 .tech-card {
     font-size: 1.3rem;
     line-height: 1.95rem;
-    color: #3f3f46;
+    color: var(--text-body);
     padding: 0.4rem 0.8rem;
-    border: 1px solid #a1a1aa;
-    border-radius: 0.8rem;
+    border: 1px solid var(--border-muted);
+    border-radius: var(--radius-md);
 }
 
 .project-links {
@@ -415,20 +414,20 @@ p.sec-para{
 }
 .contact-cards p {
     font-size: 1.6rem;
-    color: #1a1a1a;
+    color: var(--text-primary);
 }
 /* Footer */
 #footer{
    width: 100%;
-   background-color: #f4f4f4;
+   background-color: var(--bg-section);
 }
 .inner-footer{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: #1a1a1a;
+    color: var(--text-primary);
     width: 100%;
-    max-width: 110.4rem;
+    max-width: var(--container-width);
     margin: 0 auto;
     padding: 3.2rem;
 }
